@@ -25,7 +25,7 @@ public class ShooterMount implements Mechanism{
     }
 
     public double getVoltage(){
-        return inputs.data.position();
+        return inputs.data.voltage();
     }
 
     public Command setPositionCommand(double position){
